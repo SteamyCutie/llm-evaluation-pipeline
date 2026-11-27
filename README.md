@@ -2,6 +2,12 @@
 
 Test a prompt or model change on a fixed set of examples before promoting it. The included task rewrites short operational notices while preserving their meaning. A changed number, reversed loan or missing exception counts as a substantive error. The harness scores free text with normalized exact match, embedding similarity and a rubric-based LLM judge. It also compares outputs head-to-head, with the judge blinded to system identity.
 
+## Results
+
+The faithful prompt won the declared absolute-score comparison by one case (32/32 versus 31/32). The result is too close to justify treating it as a dependable quality improvement. Phi agreed with **14/20 human meaning labels**, and reversing the order changed the pairwise verdict on **13/32** cases. Among stable comparisons the judge preferred concise eleven times and faithful eight times.
+
+One false pass matters more than the headline: in `relations-4` the source says Pine Hall **closes** in winter. The faithful output says it **does not close**. Both its meaning and clarity flags passed. The regression gate can catch measured score drops, but it inherits this blind spot. Use the item-level evidence for release decisions involving negation. [Measured report](reports/REPORT.md) · [Verified benchmark run](https://github.com/SteamyCutie/llm-evaluation-pipeline/actions/runs/46074577253)
+
 ## What to inspect
 
 - [Evaluation guideline](docs/guideline.md) and [32 golden examples](data/golden.jsonl)
@@ -23,14 +29,14 @@ python -m pytest -q
 
 ## Run live
 
-The supplied Linux x86-64 launcher downloads checksum-verified generator and judge weights, starts two local llama.cpp endpoints and stops them after the command. The first run also downloads the MiniLM embedding model. Set aside about 4 GB of disk space. To regenerate and score a prompt in one command:
+The supplied Linux x86-64 launcher downloads checksum-verified generator and judge weights, starts two local llama.cpp endpoints and stops them after the command. The first run also downloads the MiniLM embedding model. Allow at least 6 GB of free disk space for weights, runtime, caches and dependencies. To regenerate and score a prompt in one command:
 
 ```sh
 bash scripts/with_local_models.sh python -m pipeline.run_eval \
   --prompt prompts/faithful.txt --output runs/faithful.json --workers 4
 ```
 
-For hosted inference, omit the launcher. Export `GEN_PROVIDER`, `GEN_MODEL`, `JUDGE_PROVIDER` and `JUDGE_MODEL` in your shell. Set each provider to `openai` or `anthropic`, using credentials for the chosen service. OpenAI-compatible servers must support Chat Completions; the judge uses a JSON schema. The Anthropic adapter requests a structured tool result. Set both per-million-token rates for each role to estimate its cost. Unknown prices are reported as null. [Environment example](.env.example)
+For hosted inference, omit the launcher. Export `GEN_PROVIDER`, `GEN_MODEL`, `JUDGE_PROVIDER` and `JUDGE_MODEL` in your shell. Set each provider to `openai` or `anthropic`, using credentials for the chosen service. Leave the base URL unset to use that provider’s hosted endpoint. OpenAI-compatible servers must support Chat Completions; the judge uses a JSON schema. The Anthropic adapter requests a structured tool result. The local launcher uses llama.cpp’s native completion endpoint for Phi so the JSON constraint starts after the assistant prefix. Set both per-million-token rates for each role to estimate its cost. Unknown prices are reported as null. [Environment example](.env.example)
 
 With endpoints configured, these commands run the complete experiment. Changing either role can change the result. Use distinct model families for generation and grading where possible.
 
@@ -54,3 +60,5 @@ Set `EVAL_LIVE=1` to make pytest generate and score a new candidate before evalu
 5. Point the test at the new task with `EVAL_CONFIG`, `BASELINE_REPORT`, `CANDIDATE_REPORT` and `CANDIDATE_PROMPT`. In live mode the candidate is generated on demand. For judge validation, supply separate input/candidate pairs with binary `human` labels and pass the corresponding `--criterion`.
 
 Every report retains the per-example outputs, score breakdown, short judge justifications, failures, usage and request latency. Metric means weight each case equally. The release gate uses the stored task thresholds. A judge agreement figure measures the particular model, rubric and calibration sample used here. Recalibrate when those change.
+
+To regenerate the example’s Markdown tables from the measured scorecards, run `python -m pip install -r reports/requirements.txt` followed by `python -m scripts.report`. The renderer uses pandas to group passes by case type.

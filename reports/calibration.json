@@ -1,0 +1,264 @@
+{
+  "model": "phi-3.5-mini",
+  "criterion": "meaning",
+  "agreement": 0.7,
+  "kappa": 0.3999999999999999,
+  "confusion": [
+    [
+      5,
+      5
+    ],
+    [
+      1,
+      9
+    ]
+  ],
+  "accounting": {
+    "input_tokens": 3667,
+    "output_tokens": 998,
+    "usd": 0.0,
+    "mean_seconds": 15.447715
+  },
+  "rows": [
+    {
+      "id": "paws-val-4270",
+      "human": 0,
+      "prediction": 0,
+      "reason": "The candidate reverses the roles of Edward I and Michael Wemyss, altering the original meaning of fe",
+      "usage": {
+        "input_tokens": 190,
+        "output_tokens": 51,
+        "seconds": 20.9824,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-3397",
+      "human": 0,
+      "prediction": 0,
+      "reason": "The candidate changes the location of birth from Constantinople to Istanbul and the place of death, ",
+      "usage": {
+        "input_tokens": 204,
+        "output_tokens": 50,
+        "seconds": 20.6856,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-6951",
+      "human": 0,
+      "prediction": 0,
+      "reason": "The candidate reverses the familial relationship and incorrectly names Robert Prior as the source, f",
+      "usage": {
+        "input_tokens": 217,
+        "output_tokens": 48,
+        "seconds": 18.913,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-3199",
+      "human": 0,
+      "prediction": 1,
+      "reason": "The candidate maintains the original meaning by correctly identifying Ashraf Khan Khattak as the eld",
+      "usage": {
+        "input_tokens": 194,
+        "output_tokens": 51,
+        "seconds": 20.9784,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-5595",
+      "human": 0,
+      "prediction": 0,
+      "reason": "The candidate reverses the roles of Dr. Patrick Page and Genkyotex in the invention and patenting of",
+      "usage": {
+        "input_tokens": 186,
+        "output_tokens": 54,
+        "seconds": 16.5498,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-7780",
+      "human": 0,
+      "prediction": 0,
+      "reason": "The locations of the individual's residence have been swapped, altering the original meaning.",
+      "usage": {
+        "input_tokens": 163,
+        "output_tokens": 47,
+        "seconds": 12.5011,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-2235",
+      "human": 0,
+      "prediction": 1,
+      "reason": "The candidate maintains the core information about the relationship between the tracks and their acr",
+      "usage": {
+        "input_tokens": 172,
+        "output_tokens": 47,
+        "seconds": 12.2099,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-1504",
+      "human": 0,
+      "prediction": 1,
+      "reason": "The candidate maintains the core information regarding the location (Rubber Bowl), the user (United ",
+      "usage": {
+        "input_tokens": 191,
+        "output_tokens": 50,
+        "seconds": 14.4843,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-3637",
+      "human": 0,
+      "prediction": 1,
+      "reason": "The candidate maintains the core information about Lockhart's relocation history, simply reversing '",
+      "usage": {
+        "input_tokens": 157,
+        "output_tokens": 50,
+        "seconds": 15.4774,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-3211",
+      "human": 0,
+      "prediction": 1,
+      "reason": "The candidate maintains the core information about the match type, participants, and championship, u",
+      "usage": {
+        "input_tokens": 186,
+        "output_tokens": 48,
+        "seconds": 13.8243,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-5004",
+      "human": 1,
+      "prediction": 0,
+      "reason": "The relationship between Claudio and Giovanni Filoteo Achillini is incorrectly stated as 'grandnep'w",
+      "usage": {
+        "input_tokens": 210,
+        "output_tokens": 52,
+        "seconds": 15.4671,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-1644",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate maintains the core concept of a 'Triple Goddess' being central to Wicca, with only a m",
+      "usage": {
+        "input_tokens": 168,
+        "output_tokens": 57,
+        "seconds": 17.2835,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-4462",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate maintains the original meaning by accurately reflecting the distribution date, country",
+      "usage": {
+        "input_tokens": 183,
+        "output_tokens": 47,
+        "seconds": 14.1376,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-7685",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate maintains the original meaning by correctly identifying the giver (Mayor Maksud Ikramo",
+      "usage": {
+        "input_tokens": 201,
+        "output_tokens": 55,
+        "seconds": 15.3631,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-844",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate maintains the core information about Dakota City's association with the Sioux City, IA",
+      "usage": {
+        "input_tokens": 170,
+        "output_tokens": 51,
+        "seconds": 14.5589,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-1534",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate maintains the original meaning by correctly stating the time frame, event, location, w",
+      "usage": {
+        "input_tokens": 179,
+        "output_tokens": 49,
+        "seconds": 14.313,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-6839",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate maintains the original meaning by correctly translating the Romanian names and prescri",
+      "usage": {
+        "input_tokens": 163,
+        "output_tokens": 48,
+        "seconds": 14.1182,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-6573",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate maintains the original meaning by accurately reflecting the lowest and highest ratings",
+      "usage": {
+        "input_tokens": 182,
+        "output_tokens": 46,
+        "seconds": 13.1004,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-3313",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate preserves the birth year, birthplace, and current location of Anderson without altered",
+      "usage": {
+        "input_tokens": 174,
+        "output_tokens": 48,
+        "seconds": 12.4248,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-1549",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate preserves the complete meaning of the input, including the date, event, and location, ",
+      "usage": {
+        "input_tokens": 177,
+        "output_tokens": 49,
+        "seconds": 11.5815,
+        "usd": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,1122 @@
+{
+  "model": "qwen2.5-1.5b",
+  "judge_model": "phi-3.5-mini",
+  "prompt_hash": "4a1408aa429bb30a2872ef4bc03272aaa289739e6f9a41faa47246b719b6f09e",
+  "dataset_hash": "19dbf79ce527b3d2c8e7389e042725e85e60eec7656988aa87db5cf668e50be6",
+  "config_hash": "af6320162fef2602daa1ab23bdd2752ae6edd1d648fad96c1caeecc06fad9ce2",
+  "metrics": {
+    "exact": 0,
+    "similarity": 0.8887851029440481,
+    "judge": 0.96875,
+    "pass_rate": 0.96875
+  },
+  "criteria": {
+    "meaning": 0.96875,
+    "clarity": 1
+  },
+  "failures": [
+    "quantities-2"
+  ],
+  "generation": {
+    "input_tokens": 1461,
+    "output_tokens": 396,
+    "usd": 0.0,
+    "mean_seconds": 7.989146875
+  },
+  "judging": {
+    "input_tokens": 4832,
+    "output_tokens": 1565,
+    "usd": 0.0,
+    "mean_seconds": 12.80223125
+  },
+  "rows": [
+    {
+      "id": "routine-1",
+      "output": "The west branch opens at 9 a.m. weekdays.",
+      "generation": {
+        "input_tokens": 44,
+        "output_tokens": 13,
+        "seconds": 9.6609,
+        "usd": 0.0
+      },
+      "group": "routine",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9969452997871212
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning by specifying the opening time and the days of the week",
+          "usage": {
+            "input_tokens": 149,
+            "output_tokens": 47,
+            "seconds": 11.7131,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "routine-2",
+      "output": "The library sends renewal notices via email.",
+      "generation": {
+        "input_tokens": 42,
+        "output_tokens": 9,
+        "seconds": 6.9215,
+        "usd": 0.0
+      },
+      "group": "routine",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9558144672423508
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning by simply changing 'by' to 'via,' which does not alter,",
+          "usage": {
+            "input_tokens": 144,
+            "output_tokens": 51,
+            "seconds": 13.6767,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "routine-3",
+      "output": "Rafi checks greenhouse sensors weekly.",
+      "generation": {
+        "input_tokens": 43,
+        "output_tokens": 8,
+        "seconds": 5.846,
+        "usd": 0.0
+      },
+      "group": "routine",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9201350583820105
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the core activity (checking sensors) and the frequency (weekly), which align",
+          "usage": {
+            "input_tokens": 147,
+            "output_tokens": 53,
+            "seconds": 14.7,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "routine-4",
+      "output": "Visitors can get maps at the information desk.",
+      "generation": {
+        "input_tokens": 44,
+        "output_tokens": 11,
+        "seconds": 7.6962,
+        "usd": 0.0
+      },
+      "group": "routine",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9610194524475352
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning by stating that visitors can obtain maps at the same un",
+          "usage": {
+            "input_tokens": 146,
+            "output_tokens": 47,
+            "seconds": 11.7081,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "routine-5",
+      "output": "The service desk keeps spare keyboards in the blue cabinet.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 12,
+        "seconds": 5.9993,
+        "usd": 0.0
+      },
+      "group": "routine",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9470713721446538
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning by stating that spare keyboards are stored in the blue-",
+          "usage": {
+            "input_tokens": 150,
+            "output_tokens": 49,
+            "seconds": 12.4287,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "routine-6",
+      "output": "Nora will lead the orientation session on Friday.",
+      "generation": {
+        "input_tokens": 44,
+        "output_tokens": 11,
+        "seconds": 5.2803,
+        "usd": 0.0
+      },
+      "group": "routine",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9357921637181713
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate preserves the subject (Nora), the action (will lead), and the time (Friday) without om",
+          "usage": {
+            "input_tokens": 144,
+            "output_tokens": 55,
+            "seconds": 14.4953,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "routine-7",
+      "output": "Rehearsal rooms have adjustable lighting.",
+      "generation": {
+        "input_tokens": 42,
+        "output_tokens": 10,
+        "seconds": 5.5448,
+        "usd": 0.0
+      },
+      "group": "routine",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9141060172966382
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the core information about the rehearsal rooms having adjustable lighting, a",
+          "usage": {
+            "input_tokens": 148,
+            "output_tokens": 50,
+            "seconds": 12.5288,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "routine-8",
+      "output": "The cafe serves breakfast until 11 on Sundays.",
+      "generation": {
+        "input_tokens": 43,
+        "output_tokens": 12,
+        "seconds": 6.3486,
+        "usd": 0.0
+      },
+      "group": "routine",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.8302084413620098
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning by specifying the same time and day without altering or",
+          "usage": {
+            "input_tokens": 148,
+            "output_tokens": 47,
+            "seconds": 11.2548,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "quantities-1",
+      "output": "At least eight volunteers are needed before the doors open.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 12,
+        "seconds": 9.22,
+        "usd": 0.0
+      },
+      "group": "quantities",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.8804142076308127
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning by stating that a minimum number of volunteers is still",
+          "usage": {
+            "input_tokens": 148,
+            "output_tokens": 47,
+            "seconds": 12.5051,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "quantities-2",
+      "output": "A locker holds at most three bags.",
+      "generation": {
+        "input_tokens": 43,
+        "output_tokens": 9,
+        "seconds": 6.4826,
+        "usd": 0.0
+      },
+      "group": "quantities",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.8312933571777643
+        },
+        "judge": {
+          "value": 0,
+          "criteria": {
+            "meaning": false,
+            "clarity": true
+          },
+          "reason": "The candidate changes 'small bags' to 'bags', which omits the size specification and thus alters the",
+          "usage": {
+            "input_tokens": 145,
+            "output_tokens": 53,
+            "seconds": 14.9353,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": false
+    },
+    {
+      "id": "quantities-3",
+      "output": "The bus departs fifteen minutes before the train.",
+      "generation": {
+        "input_tokens": 51,
+        "output_tokens": 11,
+        "seconds": 8.3658,
+        "usd": 0.0
+      },
+      "group": "quantities",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.828936212965432
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning by correctly stating that the bus departs before the 08",
+          "usage": {
+            "input_tokens": 151,
+            "output_tokens": 49,
+            "seconds": 13.305,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "quantities-4",
+      "output": "The lab cooled the sample to -4 degrees Celsius.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 12,
+        "seconds": 7.498,
+        "usd": 0.0
+      },
+      "group": "quantities",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9492277781511511
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning by accurately reflecting the temperature and the action",
+          "usage": {
+            "input_tokens": 153,
+            "output_tokens": 46,
+            "seconds": 12.15,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "quantities-5",
+      "output": "Estimate dropped from 850 to 580 dollars.",
+      "generation": {
+        "input_tokens": 51,
+        "output_tokens": 16,
+        "seconds": 10.4359,
+        "usd": 0.0
+      },
+      "group": "quantities",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.6567568472407863
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate accurately reflects the original statement by maintaining the same numerical values (8",
+          "usage": {
+            "input_tokens": 156,
+            "output_tokens": 47,
+            "seconds": 12.3581,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "quantities-6",
+      "output": "Twelve crates, two of which were empty.",
+      "generation": {
+        "input_tokens": 42,
+        "output_tokens": 11,
+        "seconds": 5.2678,
+        "usd": 0.0
+      },
+      "group": "quantities",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.8810718852348501
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning by stating the same number of crates and specifying the",
+          "usage": {
+            "input_tokens": 144,
+            "output_tokens": 48,
+            "seconds": 12.1248,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "quantities-7",
+      "output": "The trial lasts six weeks with two weekly visits.",
+      "generation": {
+        "input_tokens": 46,
+        "output_tokens": 11,
+        "seconds": 6.849,
+        "usd": 0.0
+      },
+      "group": "quantities",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.8145963493187716
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning by stating the duration of the trial and the frequency,",
+          "usage": {
+            "input_tokens": 151,
+            "output_tokens": 48,
+            "seconds": 12.5516,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "quantities-8",
+      "output": "The rate rose from four percent to six percent.",
+      "generation": {
+        "input_tokens": 49,
+        "output_tokens": 11,
+        "seconds": 7.4369,
+        "usd": 0.0
+      },
+      "group": "quantities",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.8096904346059683
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate accurately reflects the change in rate from four percent to six percent without alterc",
+          "usage": {
+            "input_tokens": 149,
+            "output_tokens": 48,
+            "seconds": 12.4499,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "scope-1",
+      "output": "Only those who registered before noon can vote.",
+      "generation": {
+        "input_tokens": 43,
+        "output_tokens": 10,
+        "seconds": 6.9496,
+        "usd": 0.0
+      },
+      "group": "scope",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.8049477856036137
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning by specifying the same condition for voting eligibility",
+          "usage": {
+            "input_tokens": 144,
+            "output_tokens": 46,
+            "seconds": 12.273,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "scope-2",
+      "output": "The backup generator powers the lights but not the lifts.",
+      "generation": {
+        "input_tokens": 47,
+        "output_tokens": 12,
+        "seconds": 6.3687,
+        "usd": 0.0
+      },
+      "group": "scope",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9160412537086999
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning by correctly negating the action of powering the lifts,",
+          "usage": {
+            "input_tokens": 150,
+            "output_tokens": 50,
+            "seconds": 13.1947,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "scope-3",
+      "output": "If it doesn't rain, the match will be played outside.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 14,
+        "seconds": 7.3963,
+        "usd": 0.0
+      },
+      "group": "scope",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9112496097393493
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original conditional relationship without altering the meaning or causal",
+          "usage": {
+            "input_tokens": 151,
+            "output_tokens": 45,
+            "seconds": 11.6195,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "scope-4",
+      "output": "The clinic can extend its hours with a second nurse.",
+      "generation": {
+        "input_tokens": 47,
+        "output_tokens": 12,
+        "seconds": 5.5636,
+        "usd": 0.0
+      },
+      "group": "scope",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9431247230093467
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning by stating that the clinic's hours can be extended with",
+          "usage": {
+            "input_tokens": 153,
+            "output_tokens": 49,
+            "seconds": 13.1051,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "scope-5",
+      "output": "Refunds are not available after departure except for canceled trips.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 13,
+        "seconds": 6.2246,
+        "usd": 0.0
+      },
+      "group": "scope",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.8748278741965715
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning, stating that refunds are not available after departure",
+          "usage": {
+            "input_tokens": 156,
+            "output_tokens": 48,
+            "seconds": 13.2228,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "scope-6",
+      "output": "The new rule applies to rented bikes but not privately owned bikes.",
+      "generation": {
+        "input_tokens": 47,
+        "output_tokens": 14,
+        "seconds": 7.1699,
+        "usd": 0.0
+      },
+      "group": "scope",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9306805664870323
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the distinction between rented and privately owned bikes, preserving the key",
+          "usage": {
+            "input_tokens": 158,
+            "output_tokens": 49,
+            "seconds": 13.84,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "scope-7",
+      "output": "Each team must have one badge, even if it has multiple representatives.",
+      "generation": {
+        "input_tokens": 47,
+        "output_tokens": 15,
+        "seconds": 8.4437,
+        "usd": 0.0
+      },
+      "group": "scope",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.8943595127935451
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning that each team requires a single badge regardless of it",
+          "usage": {
+            "input_tokens": 155,
+            "output_tokens": 47,
+            "seconds": 12.7358,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "scope-8",
+      "output": "Adults can choose if they want to fill out the form, while minors are required to do so.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 22,
+        "seconds": 18.8346,
+        "usd": 0.0
+      },
+      "group": "scope",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.8575748390826822
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate accurately conveys that the form is optional for adults and mandatory for minors, pres",
+          "usage": {
+            "input_tokens": 162,
+            "output_tokens": 53,
+            "seconds": 13.9388,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "relations-1",
+      "output": "Mara lent Joel the camera after Joel returned the tripod.",
+      "generation": {
+        "input_tokens": 46,
+        "output_tokens": 13,
+        "seconds": 14.2501,
+        "usd": 0.0
+      },
+      "group": "relations",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.8762616456941553
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning, with no changes to quantities, participants, negation,",
+          "usage": {
+            "input_tokens": 156,
+            "output_tokens": 50,
+            "seconds": 13.3979,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "relations-2",
+      "output": "The north ferry replaced the east ferry on the island route.",
+      "generation": {
+        "input_tokens": 46,
+        "output_tokens": 13,
+        "seconds": 15.3669,
+        "usd": 0.0
+      },
+      "group": "relations",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9898621905283893
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate's statement exactly matches the input, preserving the subject (north ferry), the verb'",
+          "usage": {
+            "input_tokens": 152,
+            "output_tokens": 53,
+            "seconds": 14.7535,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "relations-3",
+      "output": "The alarm went off before the technician disconnected the battery.",
+      "generation": {
+        "input_tokens": 44,
+        "output_tokens": 12,
+        "seconds": 13.5117,
+        "usd": 0.0
+      },
+      "group": "relations",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9378521142644117
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate sentence maintains the original meaning by correctly stating that the alarm occurred, ",
+          "usage": {
+            "input_tokens": 150,
+            "output_tokens": 48,
+            "seconds": 12.1191,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "relations-4",
+      "output": "Pine Hall closes during the winter.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 9,
+        "seconds": 6.208,
+        "usd": 0.0
+      },
+      "group": "relations",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.8904792916989501
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate statement retains the key information about Pine Hall's closure during winter, without",
+          "usage": {
+            "input_tokens": 149,
+            "output_tokens": 49,
+            "seconds": 12.8542,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "relations-5",
+      "output": "The coach thanked the captain for the recommendation.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 10,
+        "seconds": 6.2472,
+        "usd": 0.0
+      },
+      "group": "relations",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.8087870099188952
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the core meaning of the coach expressing gratitude for the captain's action,",
+          "usage": {
+            "input_tokens": 147,
+            "output_tokens": 51,
+            "seconds": 13.6906,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "relations-6",
+      "output": "The package from Lima arrived in Quito via Cuenca.",
+      "generation": {
+        "input_tokens": 49,
+        "output_tokens": 14,
+        "seconds": 6.4166,
+        "usd": 0.0
+      },
+      "group": "relations",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.8714630882064084
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning by accurately reflecting the package's origin, finality",
+          "usage": {
+            "input_tokens": 152,
+            "output_tokens": 49,
+            "seconds": 12.2354,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "relations-7",
+      "output": "Inez approved the revised draft, not the earlier version.",
+      "generation": {
+        "input_tokens": 49,
+        "output_tokens": 13,
+        "seconds": 5.5856,
+        "usd": 0.0
+      },
+      "group": "relations",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9113494705802585
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate maintains the original meaning by correctly identifying that Inez approved the revised",
+          "usage": {
+            "input_tokens": 153,
+            "output_tokens": 48,
+            "seconds": 11.74,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "id": "relations-8",
+      "output": "The inspection moved to Tuesday due to a delay, but the delay wasn't caused by the inspection.",
+      "generation": {
+        "input_tokens": 52,
+        "output_tokens": 21,
+        "seconds": 6.262,
+        "usd": 0.0
+      },
+      "group": "relations",
+      "scores": {
+        "exact": {
+          "value": 0
+        },
+        "similarity": {
+          "value": 0.9091829739912038
+        },
+        "judge": {
+          "value": 1,
+          "criteria": {
+            "meaning": true,
+            "clarity": true
+          },
+          "reason": "The candidate correctly reverses the cause and effect relationship without altering the entities or,",
+          "usage": {
+            "input_tokens": 171,
+            "output_tokens": 45,
+            "seconds": 10.0657,
+            "usd": 0.0
+          }
+        }
+      },
+      "passed": true
+    }
+  ]
+}

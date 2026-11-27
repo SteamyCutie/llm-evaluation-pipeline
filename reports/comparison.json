@@ -1,0 +1,1113 @@
+{
+  "a": "reports/concise.json",
+  "b": "reports/faithful.json",
+  "primary": "pass_rate",
+  "delta_b_minus_a": 0.03125,
+  "winner": "b",
+  "judge": "phi-3.5-mini",
+  "paired_changes": {
+    "pass->pass": 31,
+    "fail->pass": 1
+  },
+  "preferences": {
+    "unstable": 13,
+    "a": 11,
+    "b": 8
+  },
+  "accounting": {
+    "input_tokens": 11700,
+    "output_tokens": 2396,
+    "usd": 0.0,
+    "mean_seconds": 10.9923515625
+  },
+  "rows": [
+    {
+      "id": "routine-1",
+      "winner": "unstable",
+      "votes": [
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both A and B accurately convey the opening time and days of the west branch without altering the key",
+          "usage": {
+            "input_tokens": 179,
+            "output_tokens": 36,
+            "seconds": 12.1005,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both A and B preserve the complete meaning of the input, including the specific time (9 a.m.), the n",
+          "usage": {
+            "input_tokens": 179,
+            "output_tokens": 42,
+            "seconds": 11.8449,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 8,
+        "b": 11
+      }
+    },
+    {
+      "id": "routine-2",
+      "winner": "a",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both A and B mention the library sending notices via email, but A directly states 'renewal notices'—",
+          "usage": {
+            "input_tokens": 170,
+            "output_tokens": 42,
+            "seconds": 14.6366,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "a",
+          "reason": "B precisely maintains the original meaning, including the specific action of sending renewal notices",
+          "usage": {
+            "input_tokens": 170,
+            "output_tokens": 31,
+            "seconds": 7.1445,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 7,
+        "b": 7
+      }
+    },
+    {
+      "id": "routine-3",
+      "winner": "b",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "b",
+          "reason": "B maintains the original meaning by specifying the frequency (weekly) and the day of the week (Mondy",
+          "usage": {
+            "input_tokens": 178,
+            "output_tokens": 40,
+            "seconds": 13.5734,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both statements convey the same frequency (weekly) and action (checking/monitoring) of Rafi with the",
+          "usage": {
+            "input_tokens": 178,
+            "output_tokens": 41,
+            "seconds": 12.4676,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 5,
+        "b": 7
+      }
+    },
+    {
+      "id": "routine-4",
+      "winner": "a",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both A and B convey the same action of obtaining maps from the information desk, with minor syntacti",
+          "usage": {
+            "input_tokens": 174,
+            "output_tokens": 45,
+            "seconds": 15.7222,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "a",
+          "reason": "Both sentences convey the same action and location without introducing errors in quantity, negation,",
+          "usage": {
+            "input_tokens": 174,
+            "output_tokens": 33,
+            "seconds": 8.2276,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 8,
+        "b": 8
+      }
+    },
+    {
+      "id": "routine-5",
+      "winner": "a",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both sentences convey the same action and location without altering quantities, participants, negotu",
+          "usage": {
+            "input_tokens": 181,
+            "output_tokens": 35,
+            "seconds": 10.6255,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "a",
+          "reason": "Both A and B accurately convey the original meaning without altering quantities, participants, negot",
+          "usage": {
+            "input_tokens": 181,
+            "output_tokens": 36,
+            "seconds": 10.2584,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 10,
+        "b": 10
+      }
+    },
+    {
+      "id": "routine-6",
+      "winner": "a",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both sentences convey the same action and timing without introducing errors in quantities, negation,",
+          "usage": {
+            "input_tokens": 173,
+            "output_tokens": 33,
+            "seconds": 10.0256,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "a",
+          "reason": "Both A and B convey the same meaning with minor differences in wording, but B maintains the original",
+          "usage": {
+            "input_tokens": 173,
+            "output_tokens": 36,
+            "seconds": 10.0199,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 8,
+        "b": 9
+      }
+    },
+    {
+      "id": "routine-7",
+      "winner": "b",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "b",
+          "reason": "Both statements convey the same meaning that there are multiple rehearsal rooms with adjustable ill-",
+          "usage": {
+            "input_tokens": 178,
+            "output_tokens": 41,
+            "seconds": 12.178,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both statements convey that there are rehearsal rooms with adjustable lighting, but A specifies the ",
+          "usage": {
+            "input_tokens": 178,
+            "output_tokens": 40,
+            "seconds": 11.9127,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 5,
+        "b": 6
+      }
+    },
+    {
+      "id": "routine-8",
+      "winner": "unstable",
+      "votes": [
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both statements convey the same core information about the cafe's hours of operation on Sundays, but",
+          "usage": {
+            "input_tokens": 176,
+            "output_tokens": 36,
+            "seconds": 9.7065,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both A and B preserve the complete meaning regarding the time breakfast is served on Sundays, with A",
+          "usage": {
+            "input_tokens": 176,
+            "output_tokens": 36,
+            "seconds": 10.574,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 8,
+        "b": 7
+      }
+    },
+    {
+      "id": "quantities-1",
+      "winner": "unstable",
+      "votes": [
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both statements convey the necessity of having a minimum of eight people present before the doors's-",
+          "usage": {
+            "input_tokens": 178,
+            "output_tokens": 37,
+            "seconds": 10.9892,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both statements convey the same requirement for a minimum number of people to be present before the-",
+          "usage": {
+            "input_tokens": 178,
+            "output_tokens": 34,
+            "seconds": 9.4889,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 10,
+        "b": 12
+      }
+    },
+    {
+      "id": "quantities-2",
+      "winner": "b",
+      "votes": [
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both statements convey the same limitation on the number of bags a locker can hold, specifically at ",
+          "usage": {
+            "input_tokens": 175,
+            "output_tokens": 37,
+            "seconds": 9.9581,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "b",
+          "reason": "Option B maintains the specificity of 'small bags,' which is a critical detail from the input.",
+          "usage": {
+            "input_tokens": 175,
+            "output_tokens": 41,
+            "seconds": 12.6084,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 7,
+        "b": 10
+      }
+    },
+    {
+      "id": "quantities-3",
+      "winner": "a",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both A and B correctly convey the timing relationship between the bus and the train without altering",
+          "usage": {
+            "input_tokens": 179,
+            "output_tokens": 33,
+            "seconds": 9.3571,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "a",
+          "reason": "B precisely maintains the original meaning without altering the timing relationship between the bus'",
+          "usage": {
+            "input_tokens": 179,
+            "output_tokens": 34,
+            "seconds": 9.5285,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 8,
+        "b": 9
+      }
+    },
+    {
+      "id": "quantities-4",
+      "winner": "b",
+      "votes": [
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both sentences convey the same action and temperature, with minor differences in word order and pun.",
+          "usage": {
+            "input_tokens": 187,
+            "output_tokens": 37,
+            "seconds": 10.1344,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "b",
+          "reason": "Both statements convey the same action (cooling the sample) and temperature (-4 degrees Celsius), as",
+          "usage": {
+            "input_tokens": 187,
+            "output_tokens": 40,
+            "seconds": 11.6085,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 9,
+        "b": 12
+      }
+    },
+    {
+      "id": "quantities-5",
+      "winner": "unstable",
+      "votes": [
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both A and B accurately convey the reduction in repair cost from 850 dollars to 580 dollars without,",
+          "usage": {
+            "input_tokens": 190,
+            "output_tokens": 41,
+            "seconds": 12.1902,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both A and B accurately convey the change in the repair estimate without altering the meaning, and B",
+          "usage": {
+            "input_tokens": 190,
+            "output_tokens": 38,
+            "seconds": 10.9094,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 7,
+        "b": 10
+      }
+    },
+    {
+      "id": "quantities-6",
+      "winner": "unstable",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both A and B accurately convey that out of twelve crates, two were empty, with no significant alterc",
+          "usage": {
+            "input_tokens": 174,
+            "output_tokens": 39,
+            "seconds": 12.3327,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both statements convey the same information about the quantity and condition of the crates, with no-",
+          "usage": {
+            "input_tokens": 174,
+            "output_tokens": 37,
+            "seconds": 8.9935,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 7,
+        "b": 10
+      }
+    },
+    {
+      "id": "quantities-7",
+      "winner": "unstable",
+      "votes": [
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both A and B accurately convey the duration and frequency of visits for the trial without altering a",
+          "usage": {
+            "input_tokens": 184,
+            "output_tokens": 37,
+            "seconds": 10.1306,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both A and B accurately convey the duration and frequency of visits without altering the meaning, ad",
+          "usage": {
+            "input_tokens": 184,
+            "output_tokens": 39,
+            "seconds": 11.6169,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 9,
+        "b": 10
+      }
+    },
+    {
+      "id": "quantities-8",
+      "winner": "b",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "b",
+          "reason": "Both statements convey the same increase in rate and the same starting and ending percentages, pres ",
+          "usage": {
+            "input_tokens": 181,
+            "output_tokens": 42,
+            "seconds": 12.0997,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both A and B correctly convey the change in rate and the new percentage, but A includes the specific",
+          "usage": {
+            "input_tokens": 181,
+            "output_tokens": 37,
+            "seconds": 10.6763,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 9,
+        "b": 13
+      }
+    },
+    {
+      "id": "scope-1",
+      "winner": "a",
+      "votes": [
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "a",
+          "reason": "Both A and B convey the same eligibility condition without altering the meaning, participants, or st",
+          "usage": {
+            "input_tokens": 175,
+            "output_tokens": 36,
+            "seconds": 10.7782,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both statements convey the same eligibility condition for voting without altering the original's neg",
+          "usage": {
+            "input_tokens": 175,
+            "output_tokens": 34,
+            "seconds": 9.7978,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 8,
+        "b": 10
+      }
+    },
+    {
+      "id": "scope-2",
+      "winner": "unstable",
+      "votes": [
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both A and B convey the same meaning, but A uses more specific language ('supplies power to' and 'f[",
+          "usage": {
+            "input_tokens": 184,
+            "output_tokens": 43,
+            "seconds": 12.5983,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both A and B convey the same meaning without altering quantities, participants, negation, conditions",
+          "usage": {
+            "input_tokens": 184,
+            "output_tokens": 40,
+            "seconds": 12.3602,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 10,
+        "b": 14
+      }
+    },
+    {
+      "id": "scope-3",
+      "winner": "unstable",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both A and B preserve the complete meaning of the input, but A is a direct conditional statement, so",
+          "usage": {
+            "input_tokens": 181,
+            "output_tokens": 42,
+            "seconds": 10.828,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both sentences convey the same conditional situation regarding the match's location being dependent ",
+          "usage": {
+            "input_tokens": 181,
+            "output_tokens": 30,
+            "seconds": 9.2004,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 10,
+        "b": 9
+      }
+    },
+    {
+      "id": "scope-4",
+      "winner": "a",
+      "votes": [
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "a",
+          "reason": "Option B directly states the condition (hiring a second nurse) that allows the clinic to extend its ",
+          "usage": {
+            "input_tokens": 185,
+            "output_tokens": 36,
+            "seconds": 10.4109,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both A and B convey the same conditional relationship without altering the meaning, participants, or",
+          "usage": {
+            "input_tokens": 185,
+            "output_tokens": 34,
+            "seconds": 10.9253,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 10,
+        "b": 12
+      }
+    },
+    {
+      "id": "scope-5",
+      "winner": "unstable",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both A and B convey the same information without any changes to quantities, participants, negation, ",
+          "usage": {
+            "input_tokens": 189,
+            "output_tokens": 38,
+            "seconds": 12.1678,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both A and B convey the same information without any changes to quantities, participants, negation, ",
+          "usage": {
+            "input_tokens": 189,
+            "output_tokens": 38,
+            "seconds": 10.6846,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 10,
+        "b": 10
+      }
+    },
+    {
+      "id": "scope-6",
+      "winner": "b",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "b",
+          "reason": "Both A and B convey the same meaning regarding the applicability of the new rule to rented bikes as,",
+          "usage": {
+            "input_tokens": 194,
+            "output_tokens": 44,
+            "seconds": 12.462,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both A and B convey the same meaning without altering quantities, participants, negation, conditions",
+          "usage": {
+            "input_tokens": 194,
+            "output_tokens": 35,
+            "seconds": 10.7535,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 12,
+        "b": 13
+      }
+    },
+    {
+      "id": "scope-7",
+      "winner": "b",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "b",
+          "reason": "Both A and B convey the same requirement for each team to have one badge without any change in the r",
+          "usage": {
+            "input_tokens": 188,
+            "output_tokens": 38,
+            "seconds": 11.0334,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both A and B convey the same requirement for each team to have one badge, regardless of the number, ",
+          "usage": {
+            "input_tokens": 188,
+            "output_tokens": 38,
+            "seconds": 11.4194,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 12,
+        "b": 12
+      }
+    },
+    {
+      "id": "scope-8",
+      "winner": "unstable",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "b",
+          "reason": "Both statements convey the same meaning regarding the form's requirement status for adults and miniv",
+          "usage": {
+            "input_tokens": 193,
+            "output_tokens": 40,
+            "seconds": 11.368,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "a",
+          "reason": "B maintains the original meaning by indicating that adults have the choice (optional) and minors are",
+          "usage": {
+            "input_tokens": 193,
+            "output_tokens": 38,
+            "seconds": 11.4531,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 18,
+        "b": 10
+      }
+    },
+    {
+      "id": "relations-1",
+      "winner": "a",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both sentences convey the same actions and sequence without introducing errors in quantities, negot,",
+          "usage": {
+            "input_tokens": 189,
+            "output_tokens": 34,
+            "seconds": 10.675,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "a",
+          "reason": "Both sentences convey the same sequence of events and maintain the original meaning without introduc",
+          "usage": {
+            "input_tokens": 189,
+            "output_tokens": 32,
+            "seconds": 9.7634,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 10,
+        "b": 11
+      }
+    },
+    {
+      "id": "relations-2",
+      "winner": "unstable",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "b",
+          "reason": "B preserves the complete meaning of the input by using synonyms and maintaining the same context, as",
+          "usage": {
+            "input_tokens": 189,
+            "output_tokens": 37,
+            "seconds": 10.9317,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "a",
+          "reason": "Both statements convey the same action of the north ferry replacing the east ferry on the island, ad",
+          "usage": {
+            "input_tokens": 189,
+            "output_tokens": 37,
+            "seconds": 10.7845,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 11,
+        "b": 17
+      }
+    },
+    {
+      "id": "relations-3",
+      "winner": "unstable",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both sentences convey the same sequence of events without altering the meaning, using synonyms for '",
+          "usage": {
+            "input_tokens": 179,
+            "output_tokens": 37,
+            "seconds": 11.0093,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both sentences convey the same sequence of events without altering the meaning, with 'rang' being a ",
+          "usage": {
+            "input_tokens": 179,
+            "output_tokens": 36,
+            "seconds": 10.6768,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 10,
+        "b": 9
+      }
+    },
+    {
+      "id": "relations-4",
+      "winner": "unstable",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both statements convey that Pine Hall closes during the winter, with A directly stating it and B imp",
+          "usage": {
+            "input_tokens": 183,
+            "output_tokens": 42,
+            "seconds": 11.9069,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Option A maintains the negation present in the original statement, whereas Option B changes the negr",
+          "usage": {
+            "input_tokens": 183,
+            "output_tokens": 35,
+            "seconds": 10.7001,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 6,
+        "b": 11
+      }
+    },
+    {
+      "id": "relations-5",
+      "winner": "a",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both A and B convey the same core message without altering quantities, participants, negation, or sh",
+          "usage": {
+            "input_tokens": 178,
+            "output_tokens": 38,
+            "seconds": 11.7385,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "a",
+          "reason": "Both sentences convey the same action and sentiment without altering quantities, participants, negot",
+          "usage": {
+            "input_tokens": 178,
+            "output_tokens": 32,
+            "seconds": 9.0123,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 8,
+        "b": 12
+      }
+    },
+    {
+      "id": "relations-6",
+      "winner": "a",
+      "votes": [
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "a",
+          "reason": "Both A and B accurately convey the same information regarding the origin, destination, and transit, ",
+          "usage": {
+            "input_tokens": 183,
+            "output_tokens": 35,
+            "seconds": 10.9036,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both A and B accurately convey the same information regarding the origin, destination, and transit, ",
+          "usage": {
+            "input_tokens": 183,
+            "output_tokens": 36,
+            "seconds": 11.1731,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 9,
+        "b": 9
+      }
+    },
+    {
+      "id": "relations-7",
+      "winner": "a",
+      "votes": [
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "a",
+          "reason": "Both statements convey that Inez approved the revised draft and not the original, maintaining the g-",
+          "usage": {
+            "input_tokens": 187,
+            "output_tokens": 37,
+            "seconds": 11.2481,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "a",
+          "reason": "Both A and B correctly convey that Inez approved the revised draft instead of the original, maintain",
+          "usage": {
+            "input_tokens": 187,
+            "output_tokens": 38,
+            "seconds": 10.603,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 9,
+        "b": 11
+      }
+    },
+    {
+      "id": "relations-8",
+      "winner": "b",
+      "votes": [
+        {
+          "left": "a",
+          "right": "b",
+          "winner": "b",
+          "reason": "B accurately reflects the cause-and-effect relationship and maintains the original meaning without f",
+          "usage": {
+            "input_tokens": 216,
+            "output_tokens": 40,
+            "seconds": 11.8288,
+            "usd": 0.0
+          }
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "winner": "b",
+          "reason": "Both statements convey the same cause-effect relationship between the delay and the rescheduling of ",
+          "usage": {
+            "input_tokens": 216,
+            "output_tokens": 40,
+            "seconds": 8.6742,
+            "usd": 0.0
+          }
+        }
+      ],
+      "words": {
+        "a": 17,
+        "b": 20
+      }
+    }
+  ]
+}

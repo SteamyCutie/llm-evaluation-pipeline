@@ -26,6 +26,6 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: .cache
-          key: eval-b12815-minilm-v1
+          key: eval-b12815-phi35-minilm-v1
       - name: Generate and score the candidate, then enforce the gate
         run: EVAL_LIVE=1 EVAL_WORKERS=4 bash scripts/with_local_models.sh python -m pytest -q
