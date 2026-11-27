@@ -133,12 +133,9 @@ def main():
         "for self-hosted inference. Compute, model download, and embedding time are outside those fees "
         "and model-call timings."
     )
-    sections.append("## Interpretation")
     sections.append(
-        "The absolute winner leads by one example. Stable pairwise votes favor the other prompt. "
-        "On relations-4, the faithful rewrite reverses whether Pine Hall closes in winter, yet the "
-        "judge passes it. Its calibration false positives and the rate of order reversals make the "
-        "one-case margin insufficient evidence of a reliable improvement."
+        "See the [review of the published experiment](../README.md#results) for the negation "
+        "spot check and the implications of disagreements between scorers."
     )
     sections.append("## Inspect failures")
     for name, s in scores.items():
