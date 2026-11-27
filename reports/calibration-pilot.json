@@ -1,0 +1,264 @@
+{
+  "model": "smollm2-1.7b",
+  "criterion": "meaning",
+  "agreement": 0.5,
+  "kappa": 0.0,
+  "confusion": [
+    [
+      1,
+      9
+    ],
+    [
+      1,
+      9
+    ]
+  ],
+  "accounting": {
+    "input_tokens": 3447,
+    "output_tokens": 886,
+    "usd": 0.0,
+    "mean_seconds": 13.86755
+  },
+  "rows": [
+    {
+      "id": "paws-val-4144",
+      "human": 0,
+      "prediction": 1,
+      "reason": "The candidate preserves the complete meaning of the input in both directions. The changes to the ",
+      "usage": {
+        "input_tokens": 173,
+        "output_tokens": 43,
+        "seconds": 10.7182,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-1003",
+      "human": 0,
+      "prediction": 1,
+      "reason": "The candidate preserves the complete meaning of the input in both directions. The changes to the ",
+      "usage": {
+        "input_tokens": 204,
+        "output_tokens": 42,
+        "seconds": 10.5353,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-4758",
+      "human": 0,
+      "prediction": 1,
+      "reason": "The candidate preserves the complete meaning of the input in both directions. The changes to the ",
+      "usage": {
+        "input_tokens": 157,
+        "output_tokens": 46,
+        "seconds": 11.381,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-6287",
+      "human": 0,
+      "prediction": 1,
+      "reason": "The candidate correctly preserves the complete meaning of the input in both directions. The changes,",
+      "usage": {
+        "input_tokens": 188,
+        "output_tokens": 46,
+        "seconds": 11.3995,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-7025",
+      "human": 0,
+      "prediction": 1,
+      "reason": "The input and candidate statements are identical, with the only difference being the names of the 20",
+      "usage": {
+        "input_tokens": 190,
+        "output_tokens": 44,
+        "seconds": 10.6263,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-226",
+      "human": 0,
+      "prediction": 1,
+      "reason": "The candidate preserves the complete meaning of the input in both directions. Changes to quantities,",
+      "usage": {
+        "input_tokens": 140,
+        "output_tokens": 43,
+        "seconds": 10.1738,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-5057",
+      "human": 0,
+      "prediction": 1,
+      "reason": "The candidate correctly conveys the meaning of the input sentence, which is about the MacCormack dis",
+      "usage": {
+        "input_tokens": 169,
+        "output_tokens": 46,
+        "seconds": 11.6657,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-6035",
+      "human": 0,
+      "prediction": 1,
+      "reason": "The candidate preserves the complete meaning of the input in both directions. Changes to quantities,",
+      "usage": {
+        "input_tokens": 147,
+        "output_tokens": 43,
+        "seconds": 10.2876,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-5923",
+      "human": 0,
+      "prediction": 1,
+      "reason": "The candidate preserves the complete meaning of the input in both directions. Changes to quantities,",
+      "usage": {
+        "input_tokens": 156,
+        "output_tokens": 45,
+        "seconds": 12.0134,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-6889",
+      "human": 0,
+      "prediction": 0,
+      "reason": "The candidate changes the quantity of participants (from 'historic' to 'race rubber dish') and the ",
+      "usage": {
+        "input_tokens": 174,
+        "output_tokens": 47,
+        "seconds": 12.8662,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-4004",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate preserves the complete meaning of the input in both directions. The changes to the ",
+      "usage": {
+        "input_tokens": 174,
+        "output_tokens": 42,
+        "seconds": 10.0027,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-1450",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate preserves the complete meaning of the input in both directions. The changes to the ",
+      "usage": {
+        "input_tokens": 181,
+        "output_tokens": 44,
+        "seconds": 13.0868,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-1925",
+      "human": 1,
+      "prediction": 1,
+      "reason": "Armando Santiago (born 18 June 1932) is a Portuguese composer, conductor, music teacher, and music-l",
+      "usage": {
+        "input_tokens": 174,
+        "output_tokens": 55,
+        "seconds": 25.0651,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-1290",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate preserves the complete meaning of the input in both directions. Changes to quantities,",
+      "usage": {
+        "input_tokens": 139,
+        "output_tokens": 43,
+        "seconds": 16.5925,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-4210",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate preserves the complete meaning of the input in both directions. The changes to the ",
+      "usage": {
+        "input_tokens": 193,
+        "output_tokens": 45,
+        "seconds": 19.6284,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-5591",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate preserves the complete meaning of the input in both directions. The changes to the ",
+      "usage": {
+        "input_tokens": 194,
+        "output_tokens": 40,
+        "seconds": 13.3441,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-2651",
+      "human": 1,
+      "prediction": 0,
+      "reason": "The candidate does not preserve the complete meaning of the input in both directions. The original ",
+      "usage": {
+        "input_tokens": 157,
+        "output_tokens": 44,
+        "seconds": 18.8517,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-4656",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate preserves the complete meaning of the input in both directions. The changes to the ",
+      "usage": {
+        "input_tokens": 189,
+        "output_tokens": 41,
+        "seconds": 18.1404,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-6236",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate has changed the names of the architects from Francesco Grimaldi to Giovan Giacomo Di. ",
+      "usage": {
+        "input_tokens": 169,
+        "output_tokens": 46,
+        "seconds": 16.7937,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "paws-val-3810",
+      "human": 1,
+      "prediction": 1,
+      "reason": "The candidate correctly preserves the complete meaning of the input in both directions. The changes,",
+      "usage": {
+        "input_tokens": 179,
+        "output_tokens": 41,
+        "seconds": 14.1786,
+        "usd": 0.0
+      }
+    }
+  ]
+}

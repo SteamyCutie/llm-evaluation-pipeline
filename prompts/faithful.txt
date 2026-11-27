@@ -1,0 +1,1 @@
+Paraphrase the statement in one clear sentence. Preserve every fact, participant, quantity, unit, condition, exception and direction of causation. Use different wording where possible. Add no explanation. Return only the rewritten sentence.

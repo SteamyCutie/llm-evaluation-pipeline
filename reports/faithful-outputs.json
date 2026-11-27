@@ -1,0 +1,327 @@
+{
+  "model": "qwen2.5-1.5b",
+  "dataset_hash": "19dbf79ce527b3d2c8e7389e042725e85e60eec7656988aa87db5cf668e50be6",
+  "prompt_hash": "f6e804822baecc53002b9b4fc07e601c246b699a8703f877025576cb03291756",
+  "rows": [
+    {
+      "id": "routine-1",
+      "output": "The west branch starts at nine in the morning on weekdays.",
+      "generation": {
+        "input_tokens": 73,
+        "output_tokens": 13,
+        "seconds": 9.6399,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "routine-2",
+      "output": "The library sends reminder messages via email.",
+      "generation": {
+        "input_tokens": 71,
+        "output_tokens": 9,
+        "seconds": 3.9841,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "routine-3",
+      "output": "Rafi monitors the greenhouse sensors on Mondays.",
+      "generation": {
+        "input_tokens": 72,
+        "output_tokens": 10,
+        "seconds": 4.1485,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "routine-4",
+      "output": "Visitors may obtain maps from the information desk.",
+      "generation": {
+        "input_tokens": 73,
+        "output_tokens": 11,
+        "seconds": 6.2119,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "routine-5",
+      "output": "The service desk maintains spare keyboards in the blue cabinet.",
+      "generation": {
+        "input_tokens": 74,
+        "output_tokens": 12,
+        "seconds": 9.4561,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "routine-6",
+      "output": "Nora will preside over the orientation event on Friday.",
+      "generation": {
+        "input_tokens": 73,
+        "output_tokens": 13,
+        "seconds": 9.5372,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "routine-7",
+      "output": "Four rehearsal rooms feature adjustable lighting.",
+      "generation": {
+        "input_tokens": 71,
+        "output_tokens": 8,
+        "seconds": 6.0306,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "routine-8",
+      "output": "The cafe operates until eleven on Sundays.",
+      "generation": {
+        "input_tokens": 72,
+        "output_tokens": 9,
+        "seconds": 5.8149,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-1",
+      "output": "At least eight individuals must be present before the doors are opened.",
+      "generation": {
+        "input_tokens": 74,
+        "output_tokens": 14,
+        "seconds": 6.984,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-2",
+      "output": "A locker can contain a maximum of three small bags.",
+      "generation": {
+        "input_tokens": 72,
+        "output_tokens": 12,
+        "seconds": 6.7854,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-3",
+      "output": "The bus departs fifteen minutes earlier than the train.",
+      "generation": {
+        "input_tokens": 80,
+        "output_tokens": 12,
+        "seconds": 6.5416,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-4",
+      "output": "The sample was cooled to minus four degrees Celsius in the lab.",
+      "generation": {
+        "input_tokens": 74,
+        "output_tokens": 14,
+        "seconds": 5.8375,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-5",
+      "output": "The repair cost reduced from 850 dollars to 580 dollars.",
+      "generation": {
+        "input_tokens": 80,
+        "output_tokens": 18,
+        "seconds": 6.606,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-6",
+      "output": "Only two of the twelve crates were devoid of contents.",
+      "generation": {
+        "input_tokens": 71,
+        "output_tokens": 12,
+        "seconds": 4.0584,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-7",
+      "output": "The trial spans six weeks, necessitating two visits each week.",
+      "generation": {
+        "input_tokens": 75,
+        "output_tokens": 14,
+        "seconds": 4.7917,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-8",
+      "output": "The rate rose by two percentage points, from four percent to six percent.",
+      "generation": {
+        "input_tokens": 78,
+        "output_tokens": 16,
+        "seconds": 5.6425,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-1",
+      "output": "Only those who registered before noon are eligible to vote.",
+      "generation": {
+        "input_tokens": 72,
+        "output_tokens": 12,
+        "seconds": 4.6979,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-2",
+      "output": "The backup generator supplies power to the lights but fails to energize the lifts.",
+      "generation": {
+        "input_tokens": 76,
+        "output_tokens": 17,
+        "seconds": 7.2328,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-3",
+      "output": "The match will take place outdoors unless it rains.",
+      "generation": {
+        "input_tokens": 74,
+        "output_tokens": 11,
+        "seconds": 5.1938,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-4",
+      "output": "The clinic could expand its operating hours if another nurse is employed.",
+      "generation": {
+        "input_tokens": 76,
+        "output_tokens": 14,
+        "seconds": 6.4403,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-5",
+      "output": "Refunds are not available after departure except for canceled trips.",
+      "generation": {
+        "input_tokens": 74,
+        "output_tokens": 13,
+        "seconds": 5.843,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-6",
+      "output": "The new regulation applies to rented bicycles but not to privately owned ones.",
+      "generation": {
+        "input_tokens": 76,
+        "output_tokens": 15,
+        "seconds": 5.0997,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-7",
+      "output": "Every team requires one badge, regardless of the number of representatives sent.",
+      "generation": {
+        "input_tokens": 76,
+        "output_tokens": 15,
+        "seconds": 5.5473,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-8",
+      "output": "The form is optional for adults and mandatory for minors.",
+      "generation": {
+        "input_tokens": 74,
+        "output_tokens": 12,
+        "seconds": 4.4241,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-1",
+      "output": "Mara gave Joel the camera because Joel had returned the tripod.",
+      "generation": {
+        "input_tokens": 75,
+        "output_tokens": 14,
+        "seconds": 5.5645,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-2",
+      "output": "The north ferry took over the service previously provided by the east ferry on the island route.",
+      "generation": {
+        "input_tokens": 75,
+        "output_tokens": 19,
+        "seconds": 8.1759,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-3",
+      "output": "The alarm rang before the technician disconnected the battery.",
+      "generation": {
+        "input_tokens": 73,
+        "output_tokens": 11,
+        "seconds": 3.9635,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-4",
+      "output": "Unlike Cedar Hall, Pine Hall does not close during the winter.",
+      "generation": {
+        "input_tokens": 74,
+        "output_tokens": 14,
+        "seconds": 5.621,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-5",
+      "output": "The coach expressed gratitude to the captain for suggesting the new assistant.",
+      "generation": {
+        "input_tokens": 74,
+        "output_tokens": 14,
+        "seconds": 5.7977,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-6",
+      "output": "The shipment from Lima arrived in Quito through Cuenca.",
+      "generation": {
+        "input_tokens": 78,
+        "output_tokens": 14,
+        "seconds": 5.5659,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-7",
+      "output": "Inez endorsed the revised version of the draft, not the original.",
+      "generation": {
+        "input_tokens": 78,
+        "output_tokens": 15,
+        "seconds": 4.5626,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-8",
+      "output": "The inspection was postponed to Tuesday due to a delay; the delay did not cause the inspection to be delayed.",
+      "generation": {
+        "input_tokens": 81,
+        "output_tokens": 23,
+        "seconds": 5.2199,
+        "usd": 0.0
+      }
+    }
+  ]
+}

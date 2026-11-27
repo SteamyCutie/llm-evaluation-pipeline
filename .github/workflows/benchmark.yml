@@ -1,0 +1,37 @@
+name: Score both prompts and validate judge
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt polars==1.32.3
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: eval-b12815-phi35-minilm-v1
+      - run: python -m scripts.prepare_calibration
+      - name: Evaluate the published generations
+        run: |
+          bash scripts/with_local_models.sh bash -euxc '
+            python -m pipeline.calibrate --workers 4
+            for p in concise faithful; do
+              python -m pipeline.run_eval --outputs "reports/$p-outputs.json" --output "reports/$p.json" --workers 4
+            done
+            python -m pipeline.compare reports/concise.json reports/faithful.json --workers 4
+          '
+      - uses: actions/upload-artifact@v4
+        with:
+          name: measured-scorecards
+          path: |
+            reports/concise.json
+            reports/faithful.json
+            reports/comparison.json
+            reports/calibration.json

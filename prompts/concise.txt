@@ -1,0 +1,1 @@
+Rewrite the given statement as briefly as possible. Return only the rewritten statement.

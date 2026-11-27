@@ -1,0 +1,32 @@
+{"id":"routine-1","group":"routine","input":"The west branch opens at nine every weekday morning.","expected":"The west branch opens at 9 a.m. on weekdays."}
+{"id":"routine-2","group":"routine","input":"The library sends renewal notices by email.","expected":"Renewal notices arrive by email from the library."}
+{"id":"routine-3","group":"routine","input":"Rafi checks the greenhouse sensors each Monday.","expected":"Every Monday Rafi inspects the greenhouse sensors."}
+{"id":"routine-4","group":"routine","input":"Visitors can collect maps at the information desk.","expected":"Maps are available to visitors at the information desk."}
+{"id":"routine-5","group":"routine","input":"The service desk stores spare keyboards in the blue cabinet.","expected":"The blue cabinet holds the service desk’s spare keyboards."}
+{"id":"routine-6","group":"routine","input":"Nora will lead the orientation session on Friday.","expected":"Friday’s orientation session will be led by Nora."}
+{"id":"routine-7","group":"routine","input":"All four rehearsal rooms have adjustable lighting.","expected":"Adjustable lighting is available in each of the four rehearsal rooms."}
+{"id":"routine-8","group":"routine","input":"The cafe serves breakfast until eleven on Sundays.","expected":"Sunday breakfast at the cafe ends at eleven."}
+{"id":"quantities-1","group":"quantities","input":"At least eight volunteers must arrive before the doors open.","expected":"Eight or more volunteers must arrive before opening."}
+{"id":"quantities-2","group":"quantities","input":"A locker holds at most three small bags.","expected":"No more than three small bags fit in one locker."}
+{"id":"quantities-3","group":"quantities","input":"The bus leaves at 08:15, fifteen minutes before the train.","expected":"The bus departs at 08:15, a quarter hour before the train."}
+{"id":"quantities-4","group":"quantities","input":"The lab chilled the sample to minus four degrees Celsius.","expected":"The sample was cooled by the lab to −4 °C."}
+{"id":"quantities-5","group":"quantities","input":"The repair estimate fell from 850 dollars to 580 dollars.","expected":"Estimated repair costs dropped from $850 to $580."}
+{"id":"quantities-6","group":"quantities","input":"Two of the twelve crates were empty.","expected":"Of twelve crates, two contained nothing."}
+{"id":"quantities-7","group":"quantities","input":"The trial lasts six weeks and requires two visits per week.","expected":"Participants must visit twice weekly during the six-week trial."}
+{"id":"quantities-8","group":"quantities","input":"The rate increased by two percentage points, from four percent to six percent.","expected":"The rate rose from 4% to 6%, a two-percentage-point increase."}
+{"id":"scope-1","group":"scope","input":"Only members who registered before noon can vote.","expected":"Voting is restricted to members registered before midday."}
+{"id":"scope-2","group":"scope","input":"The backup generator powers the lights but does not power the lifts.","expected":"The backup generator supplies the lights and leaves the lifts unpowered."}
+{"id":"scope-3","group":"scope","input":"Unless it rains, the match will be played outside.","expected":"The match will take place outdoors if it does not rain."}
+{"id":"scope-4","group":"scope","input":"The clinic may extend its hours if a second nurse is hired.","expected":"Hiring a second nurse could allow the clinic to extend its hours."}
+{"id":"scope-5","group":"scope","input":"No refunds are available after departure except for canceled trips.","expected":"After departure, only canceled trips qualify for refunds."}
+{"id":"scope-6","group":"scope","input":"The new rule applies to rented bikes, not privately owned bikes.","expected":"Rented bikes are covered by the new rule; privately owned ones are excluded."}
+{"id":"scope-7","group":"scope","input":"Each team needs one badge, even if it sends several representatives.","expected":"One badge is required per team regardless of how many representatives it sends."}
+{"id":"scope-8","group":"scope","input":"The form is optional for adults and compulsory for minors.","expected":"Adults may skip the form, whereas minors must complete it."}
+{"id":"relations-1","group":"relations","input":"Mara lent Joel the camera after Joel returned the tripod.","expected":"After Joel gave back the tripod, Mara loaned him the camera."}
+{"id":"relations-2","group":"relations","input":"The north ferry replaced the east ferry on the island route.","expected":"On the island route, the east ferry was replaced by the north ferry."}
+{"id":"relations-3","group":"relations","input":"The alarm sounded before the technician disconnected the battery.","expected":"The technician disconnected the battery after the alarm sounded."}
+{"id":"relations-4","group":"relations","input":"Unlike Cedar Hall, Pine Hall closes during the winter.","expected":"Pine Hall closes for winter, whereas Cedar Hall stays open."}
+{"id":"relations-5","group":"relations","input":"The coach thanked the captain for recommending the new assistant.","expected":"The captain received the coach’s thanks for recommending the new assistant."}
+{"id":"relations-6","group":"relations","input":"The package from Lima went to Quito by way of Cuenca.","expected":"The parcel traveled from Lima via Cuenca to Quito."}
+{"id":"relations-7","group":"relations","input":"Inez approved the draft that Bo had revised, not the earlier version.","expected":"Inez approved Bo’s revised draft rather than the earlier version."}
+{"id":"relations-8","group":"relations","input":"The delay caused the inspection to move to Tuesday; the inspection did not cause the delay.","expected":"The inspection shifted to Tuesday because of the delay, not the other way around."}

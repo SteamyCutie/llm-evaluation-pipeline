@@ -1,0 +1,327 @@
+{
+  "model": "qwen2.5-1.5b",
+  "dataset_hash": "19dbf79ce527b3d2c8e7389e042725e85e60eec7656988aa87db5cf668e50be6",
+  "prompt_hash": "4a1408aa429bb30a2872ef4bc03272aaa289739e6f9a41faa47246b719b6f09e",
+  "rows": [
+    {
+      "id": "routine-1",
+      "output": "The west branch opens at 9 a.m. weekdays.",
+      "generation": {
+        "input_tokens": 44,
+        "output_tokens": 13,
+        "seconds": 9.6609,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "routine-2",
+      "output": "The library sends renewal notices via email.",
+      "generation": {
+        "input_tokens": 42,
+        "output_tokens": 9,
+        "seconds": 6.9215,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "routine-3",
+      "output": "Rafi checks greenhouse sensors weekly.",
+      "generation": {
+        "input_tokens": 43,
+        "output_tokens": 8,
+        "seconds": 5.846,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "routine-4",
+      "output": "Visitors can get maps at the information desk.",
+      "generation": {
+        "input_tokens": 44,
+        "output_tokens": 11,
+        "seconds": 7.6962,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "routine-5",
+      "output": "The service desk keeps spare keyboards in the blue cabinet.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 12,
+        "seconds": 5.9993,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "routine-6",
+      "output": "Nora will lead the orientation session on Friday.",
+      "generation": {
+        "input_tokens": 44,
+        "output_tokens": 11,
+        "seconds": 5.2803,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "routine-7",
+      "output": "Rehearsal rooms have adjustable lighting.",
+      "generation": {
+        "input_tokens": 42,
+        "output_tokens": 10,
+        "seconds": 5.5448,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "routine-8",
+      "output": "The cafe serves breakfast until 11 on Sundays.",
+      "generation": {
+        "input_tokens": 43,
+        "output_tokens": 12,
+        "seconds": 6.3486,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-1",
+      "output": "At least eight volunteers are needed before the doors open.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 12,
+        "seconds": 9.22,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-2",
+      "output": "A locker holds at most three bags.",
+      "generation": {
+        "input_tokens": 43,
+        "output_tokens": 9,
+        "seconds": 6.4826,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-3",
+      "output": "The bus departs fifteen minutes before the train.",
+      "generation": {
+        "input_tokens": 51,
+        "output_tokens": 11,
+        "seconds": 8.3658,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-4",
+      "output": "The lab cooled the sample to -4 degrees Celsius.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 12,
+        "seconds": 7.498,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-5",
+      "output": "Estimate dropped from 850 to 580 dollars.",
+      "generation": {
+        "input_tokens": 51,
+        "output_tokens": 16,
+        "seconds": 10.4359,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-6",
+      "output": "Twelve crates, two of which were empty.",
+      "generation": {
+        "input_tokens": 42,
+        "output_tokens": 11,
+        "seconds": 5.2678,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-7",
+      "output": "The trial lasts six weeks with two weekly visits.",
+      "generation": {
+        "input_tokens": 46,
+        "output_tokens": 11,
+        "seconds": 6.849,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "quantities-8",
+      "output": "The rate rose from four percent to six percent.",
+      "generation": {
+        "input_tokens": 49,
+        "output_tokens": 11,
+        "seconds": 7.4369,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-1",
+      "output": "Only those who registered before noon can vote.",
+      "generation": {
+        "input_tokens": 43,
+        "output_tokens": 10,
+        "seconds": 6.9496,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-2",
+      "output": "The backup generator powers the lights but not the lifts.",
+      "generation": {
+        "input_tokens": 47,
+        "output_tokens": 12,
+        "seconds": 6.3687,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-3",
+      "output": "If it doesn't rain, the match will be played outside.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 14,
+        "seconds": 7.3963,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-4",
+      "output": "The clinic can extend its hours with a second nurse.",
+      "generation": {
+        "input_tokens": 47,
+        "output_tokens": 12,
+        "seconds": 5.5636,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-5",
+      "output": "Refunds are not available after departure except for canceled trips.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 13,
+        "seconds": 6.2246,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-6",
+      "output": "The new rule applies to rented bikes but not privately owned bikes.",
+      "generation": {
+        "input_tokens": 47,
+        "output_tokens": 14,
+        "seconds": 7.1699,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-7",
+      "output": "Each team must have one badge, even if it has multiple representatives.",
+      "generation": {
+        "input_tokens": 47,
+        "output_tokens": 15,
+        "seconds": 8.4437,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "scope-8",
+      "output": "Adults can choose if they want to fill out the form, while minors are required to do so.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 22,
+        "seconds": 18.8346,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-1",
+      "output": "Mara lent Joel the camera after Joel returned the tripod.",
+      "generation": {
+        "input_tokens": 46,
+        "output_tokens": 13,
+        "seconds": 14.2501,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-2",
+      "output": "The north ferry replaced the east ferry on the island route.",
+      "generation": {
+        "input_tokens": 46,
+        "output_tokens": 13,
+        "seconds": 15.3669,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-3",
+      "output": "The alarm went off before the technician disconnected the battery.",
+      "generation": {
+        "input_tokens": 44,
+        "output_tokens": 12,
+        "seconds": 13.5117,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-4",
+      "output": "Pine Hall closes during the winter.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 9,
+        "seconds": 6.208,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-5",
+      "output": "The coach thanked the captain for the recommendation.",
+      "generation": {
+        "input_tokens": 45,
+        "output_tokens": 10,
+        "seconds": 6.2472,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-6",
+      "output": "The package from Lima arrived in Quito via Cuenca.",
+      "generation": {
+        "input_tokens": 49,
+        "output_tokens": 14,
+        "seconds": 6.4166,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-7",
+      "output": "Inez approved the revised draft, not the earlier version.",
+      "generation": {
+        "input_tokens": 49,
+        "output_tokens": 13,
+        "seconds": 5.5856,
+        "usd": 0.0
+      }
+    },
+    {
+      "id": "relations-8",
+      "output": "The inspection moved to Tuesday due to a delay, but the delay wasn't caused by the inspection.",
+      "generation": {
+        "input_tokens": 52,
+        "output_tokens": 21,
+        "seconds": 6.262,
+        "usd": 0.0
+      }
+    }
+  ]
+}

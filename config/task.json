@@ -1,0 +1,20 @@
+{
+  "dataset": "data/golden.jsonl",
+  "calibration": "runs/calibration.jsonl",
+  "rubric": "Determine whether the candidate preserves the complete meaning of the input in both directions. Changes to quantities, participants, negation, conditions, time, or causation are errors. A matching topic is insufficient. For clarity, require a readable standalone statement without commentary; ignore length as a signal of quality.",
+  "criteria": [
+    "meaning",
+    "clarity"
+  ],
+  "scorers": [
+    "exact",
+    "similarity",
+    "judge"
+  ],
+  "gate": {
+    "metric": "pass_rate",
+    "minimum": 0.65,
+    "max_drop": 0.1
+  },
+  "max_tokens": 80
+}
