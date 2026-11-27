@@ -90,8 +90,20 @@ class Client:
                     },
                 }
             route = "/chat/completions"
+        elif self.provider == "llama-phi":
+            # Apply Phi's role delimiters before decoding; the grammar constrains only the answer.
+            prompt = f"<|system|>\n{instruction}<|end|>\n<|user|>\n{user}<|end|>\n<|assistant|>\n"
+            payload = {
+                "prompt": prompt,
+                "n_predict": limit,
+                "temperature": 0,
+                "cache_prompt": True,
+            }
+            if schema:
+                payload["json_schema"] = schema
+            route = "/completion"
         else:
-            raise ValueError("Supported providers: openai, anthropic")
+            raise ValueError("Supported providers: openai, anthropic, llama-phi")
         start = time.perf_counter()
         req = urllib.request.Request(
             self.base + route, data=json.dumps(payload).encode(), headers=headers
@@ -101,9 +113,11 @@ class Client:
                 body = json.load(response)
         except urllib.error.HTTPError as exc:
             detail = exc.read().decode("utf-8", errors="replace")[:500]
-            raise RuntimeError(f"{self.provider} {self.model}: HTTP {exc.code}: {detail}") from exc
+            raise RuntimeError(
+                f"{self.provider} {self.model}: HTTP {exc.code}: {detail}"
+            ) from exc
         latency = time.perf_counter() - start
-        u = body["usage"]
+        u = body.get("usage", {})
         if self.provider == "anthropic":
             inp, out = u["input_tokens"], u["output_tokens"]
             text = (
@@ -113,6 +127,9 @@ class Client:
                 if schema
                 else "".join(x["text"] for x in body["content"] if x["type"] == "text")
             )
+        elif self.provider == "llama-phi":
+            inp, out = body["tokens_evaluated"], body["tokens_predicted"]
+            text = body["content"]
         else:
             inp, out = u["prompt_tokens"], u["completion_tokens"]
             text = body["choices"][0]["message"]["content"]

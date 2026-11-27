@@ -22,7 +22,7 @@ fi
 export LD_LIBRARY_PATH="$root/bin:${LD_LIBRARY_PATH:-}"
 unset OPENAI_API_KEY GEN_API_KEY JUDGE_API_KEY
 export GEN_PROVIDER=openai GEN_MODEL=qwen2.5-1.5b GEN_BASE_URL=http://127.0.0.1:18876/v1
-export JUDGE_PROVIDER=openai JUDGE_MODEL=phi-3.5-mini JUDGE_BASE_URL=http://127.0.0.1:18877/v1
+export JUDGE_PROVIDER=llama-phi JUDGE_MODEL=phi-3.5-mini JUDGE_BASE_URL=http://127.0.0.1:18877
 export GEN_INPUT_USD_PER_M=0 GEN_OUTPUT_USD_PER_M=0 JUDGE_INPUT_USD_PER_M=0 JUDGE_OUTPUT_USD_PER_M=0
 pids=()
 cleanup() { for pid in "${pids[@]}"; do kill "$pid" 2>/dev/null || true; done; }
