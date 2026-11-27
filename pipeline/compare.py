@@ -22,6 +22,8 @@ def main():
     cfg = json.loads(Path(args.config).read_text(encoding="utf-8"))
     cases = jsonl(cfg["dataset"])
     a, b = [json.loads(Path(f).read_text(encoding="utf-8")) for f in (args.a, args.b)]
+    if a["judge_model"] != b["judge_model"]:
+        raise ValueError("Absolute scores must come from the same judge")
     for report in (a, b):
         if (
             report["dataset_hash"] != digest(cases)

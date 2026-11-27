@@ -20,6 +20,7 @@ if [[ ! -x "$root/bin/llama-server" ]]; then
   tar -xzf "$root/runtime.tgz" --strip-components=1 -C "$root/bin"
 fi
 export LD_LIBRARY_PATH="$root/bin:${LD_LIBRARY_PATH:-}"
+unset OPENAI_API_KEY GEN_API_KEY JUDGE_API_KEY
 export GEN_PROVIDER=openai GEN_MODEL=qwen2.5-1.5b GEN_BASE_URL=http://127.0.0.1:18876/v1
 export JUDGE_PROVIDER=openai JUDGE_MODEL=phi-3.5-mini JUDGE_BASE_URL=http://127.0.0.1:18877/v1
 export GEN_INPUT_USD_PER_M=0 GEN_OUTPUT_USD_PER_M=0 JUDGE_INPUT_USD_PER_M=0 JUDGE_OUTPUT_USD_PER_M=0
@@ -30,7 +31,9 @@ for role in GEN JUDGE; do
   model="${role}_MODEL"
   url="${role}_BASE_URL"
   address="${!url%/v1}"
-  "$root/bin/llama-server" -m "$root/${role,,}.gguf" --host 127.0.0.1 --port "${address##*:}" --alias "${!model}" -c 8192 -np 4 -t 4 --jinja >"$root/$role.log" 2>&1 &
+  template=()
+  if [[ "$role" == JUDGE ]]; then template=(--chat-template-file scripts/phi35.jinja); fi
+  "$root/bin/llama-server" -m "$root/${role,,}.gguf" --host 127.0.0.1 --port "${address##*:}" --alias "${!model}" -c 8192 -np 4 -t 4 --jinja "${template[@]}" >"$root/$role.log" 2>&1 &
   pid=$!
   pids+=("$pid")
   for attempt in {1..120}; do

@@ -2,6 +2,7 @@ import hashlib
 import json
 import os
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -95,8 +96,12 @@ class Client:
         req = urllib.request.Request(
             self.base + route, data=json.dumps(payload).encode(), headers=headers
         )
-        with urllib.request.urlopen(req, timeout=240) as response:
-            body = json.load(response)
+        try:
+            with urllib.request.urlopen(req, timeout=240) as response:
+                body = json.load(response)
+        except urllib.error.HTTPError as exc:
+            detail = exc.read().decode("utf-8", errors="replace")[:500]
+            raise RuntimeError(f"{self.provider} {self.model}: HTTP {exc.code}: {detail}") from exc
         latency = time.perf_counter() - start
         u = body["usage"]
         if self.provider == "anthropic":
